@@ -1,4 +1,3 @@
-# Bot Weapons and Equipment Wiki
 Here you can find additional information about the mod and certain features that aren't available or explained via the ingame menu.
 
 ### Keeping custom weapon blueprints and online replacements saved between updates
