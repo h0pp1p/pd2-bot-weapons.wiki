@@ -1,7 +1,7 @@
 Here you can find additional information about the mod and certain features that aren't available or explained via the ingame menu.
 
 ## Weapon differences
-Provided you have ticked the option to adjust the bots weapon damage, there's a few things about the AI weapons that get adjusted besides falloff removal and difficulty scaling. Having the option enabled is recommended as Overkill hasn't intended the bots to use different weapons and therefore the presets defined for other weapons than rifles are mostly not very useable.
+Overkill hasn't intended the bots to use different weapons and therefore the presets defined for weapons other than rifles are mostly not well suited for the bots. Provided you have ticked the option to adjust the bots weapon damage, there's a few things about the AI weapons that get adjusted besides falloff removal and difficulty scaling. 
 #### Pistols
 Pistols have increased damage and accuracy to compensate for the lack of autofire and mag size so they can be as efficient as Vanilla rifles. Noteable differences are the Bronco and Deagle which have greatly increased damage but a mag size of 6, slower reload and default accuracy.
 #### Rifles
