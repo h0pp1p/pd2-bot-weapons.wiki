@@ -4,7 +4,7 @@ Here you can find additional information about the mod and certain features that
 #### Pistols
 Pistols have increased damage and accuracy to compensate for the lack of autofire and mag size so they can be as efficient as Vanilla rifles. Noteable differences are the Bronco and Deagle which have greatly increased damage but a mag size of 6, slower reload and default accuracy.
 #### Rifles
-Rifles remain mostly unchanged from Vanilla. They have the Vanilla mag size of 20, accuracy and power. The only exceptions are the M308 which has a mag size of 10 and more power but also slower reload and the Bootleg which acts like an LMG (see below).
+Rifles remain generally unchanged from Vanilla. They have the Vanilla mag size of 20, accuracy and power. The only exceptions are the M308 which has a mag size of 10 and more power but also slower reload and the Bootleg which acts like an LMG (see below).
 #### Shotguns
 Shotguns didn't change much, apart from having their damage increased, they behave exactly like the Vanilla presets defined for them. They all have a mag size of 6, except for the Mosconi, Joceline and IZHMA, which have 2 and 20 respectively.
 #### SMGs
