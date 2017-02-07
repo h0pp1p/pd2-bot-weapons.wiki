@@ -10,11 +10,11 @@ Shotguns didn't change much, apart from having their damage increased, they beha
 #### SMGs
 SMGs have slightly lower damage than rifles to compensate for their higher mag size of 30 and general faster ROF. Otherwise they remain unchanged and behave like Rifles. Additionally the Kobus 90 and Typewriter have reduced accuracy and slower reload but a mag size of 50.
 #### LMGs
-LMGs have their accuracy and reload time greatly reduced in exchange for their high mag size of 200. They deal the same damage as SMGs and have their presets changed to enable the bot to make more use of autofire.
+LMGs have their accuracy and reload speed greatly reduced in exchange for their high mag size of 200. They deal the same damage as SMGs and have their presets changed to enable the bot to make more use of autofire.
 #### Akimbo Pistols
-Akimbo Pistols deal the same damage as Rifles. They have a mag size of 30 but slightly reduced accuracy and slower reload time.
+Akimbo Pistols have the same damage and mag size as SMGs with increased single fire rate. They have a slightly increased reload time.
 #### Akimbo SMGs
-You could classify those as small LMGs. They have a mag size of 60, high ROF but greatly reduced reload time and accuracy (Though not as much reduced as LMGs).
+You could classify those as small LMGs. They have a mag size of 60, high ROF but greatly increased reload time and accuracy (Though not as much reduced as LMGs).
 #### Snipers
 Snipers have highly increased damage in exchange for a low mag size of 5, very slow reload and slow firing speed.
 
