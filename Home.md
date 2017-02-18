@@ -31,5 +31,5 @@ Example:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"wpn_fps_smg_mp5_m_std",`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`"wpn_fps_smg_mp5_s_solid"`  
 &nbsp;&nbsp;&nbsp;&nbsp;`]`  
-&nbsp;&nbsp;`}`
+&nbsp;&nbsp;`}`  
 `}`
