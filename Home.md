@@ -6,4 +6,7 @@ Overkill made it possible to customize your bots via 3 loadout slots. Some peopl
 2. Customize the bots however you want.
 3. Click the "Character Settings" button in the top right and select "Apply loadouts to characters".
 4. You will see that your selections in the Crew Management are gone and will show "Character" now instead.
+5. Repeat steps 1-5 for all the characters you want to customize.
+6. After you're done, you can clear your preferred characters list so you will get random bots in your heists. 
+
 If you followed those steps, characters will use their loadouts even if you don't set anything up in Crew Management. Keep in mind that if you do set something up in Crew Management while also having character specific loadouts, the loadout slots from Crew Management will have a higher priority than the character loadouts.
