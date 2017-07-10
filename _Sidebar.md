@@ -1,0 +1,1 @@
+[Setting character specific loadouts](#setting-character-specific-loadouts)
