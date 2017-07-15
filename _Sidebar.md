@@ -1,1 +1,1 @@
-[**Character specific loadouts**](https://github.com/segabl/pd2-bot-weapons/wiki#setting-character-specific-loadouts)
+[**Character specific loadouts**](#character-specific-loadouts)
