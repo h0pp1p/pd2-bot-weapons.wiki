@@ -16,3 +16,6 @@ Overkill made it possible to customize your bots via 3 loadout slots. Some peopl
 6. After you're done, you can clear your preferred characters list so you will get random bots in your heists. 
 
 If you followed those steps, characters will use their loadouts even if you don't set anything up in Crew Management. Keep in mind that if you do set something up in Crew Management while also having character specific loadouts, the loadout slots from Crew Management will have a higher priority than the character loadouts.
+
+# Bot chatter
+April 1st 2021 introduced a feature for bots to occasionally have a conversation in the chat. Originally intended as just an April Fools joke, this can now be enabled in the mod options. In addition to the original behaviour, you can add custom text by copying one of the quotes files in the mod's data folder to mods/saves and rename it to ``bot_weapons_quotes.json``. The mod will load this file instead of the ones provided in the data folder.
